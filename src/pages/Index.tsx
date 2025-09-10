@@ -362,7 +362,7 @@ const Index = () => {
         </motion.div>
         
         {/* Content creation CTA - Changed from yellow to sky blue */}
-        <div className="bg-gray-900 text-white py-16 mt-12">
+        <div className="bg-gray-900 text-white py-16 mt-12 relative">
           <div className="container">
             <div className="max-w-3xl mx-auto text-center">
               <div className="inline-block bg-sky-500 px-4 py-1 text-white font-bold mb-6">
@@ -379,6 +379,29 @@ const Index = () => {
                 Add Your Content
               </Link>
             </div>
+          </div>
+          <div className="mt-8 flex flex-row justify-center items-center space-x-4">
+            <Link
+              to="/category/videos"
+              className="inline-block bg-sky-500 hover:bg-sky-600 text-white font-semibold py-4 px-8 rounded-md shadow-lg transition-colors"
+            >
+              Watch Video
+            </Link>
+            <Link to="/add-content" className="inline-block bg-sky-500 hover:bg-sky-600 text-white font-semibold py-4 px-8 rounded-md shadow-lg transition-colors">
+              Add Content
+            </Link>
+            <Link
+              to="/kidszone"
+              className="inline-block bg-sky-500 hover:bg-sky-600 text-white font-semibold py-4 px-8 rounded-md shadow-lg transition-colors"
+            >
+              Kids Zone
+            </Link>
+            <Link
+              to="/category/audios"
+              className="inline-block bg-sky-500 hover:bg-sky-600 text-white font-semibold py-4 px-8 rounded-md shadow-lg transition-colors"
+            >
+              Listen to Audios
+            </Link>
           </div>
         </div>
       </main>

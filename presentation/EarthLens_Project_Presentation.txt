@@ -1,0 +1,40 @@
+
+
+
+
+Existing System:
+- Limited multimedia support and less intuitive user interface.
+- Manual content sharProposed System:
+- A modern, user-friendly platform for sharing educational content enriched with multimedia.
+- Supports easy content creation, editing, and management.
+- Encourages community engagement and knowledge sharing.
+- Designed to be accessible and inclusive for a broad audience.ing with minimal categorization.
+- Less focus on educational metadata and content validation.
+- Limited community interaction features.
+
+System Requirements:
+
+Software Requirements:
+- Operating System: Windows 10 or later, macOS, or Linux
+- Web Browser: Latest versions of Chrome, Firefox, Safari, or Edge
+- Node.js and npm for development and build processes
+- Code Editor: Visual Studio Code or equivalent
+- Dependencies: React, TypeScript, Tailwind CSS, and other npm packages as per package.json
+
+Hardware Requirements:
+- Minimum 4GB RAM (8GB recommended)
+- Dual-core processor or better
+- At least 500MB free disk space for project files and dependencies
+- Internet connection for accessing online resources and APIs
+
+System Design Overview:
+
+- The EarthLens platform is built using React with TypeScript for a robust and scalable frontend.
+- UI components are modular, including ContentForm, ContentTabs, and MediaUploader for efficient content management.
+- State management leverages React hooks for responsive and dynamic user interactions.
+- Data persistence is currently handled via local storage and mock data, with plans for backend API integration.
+- The design emphasizes accessibility, responsiveness, and ease of use across devices.
+- Educational metadata and content validation are integrated to ensure quality and relevance.
+- The architecture supports future enhancements like user roles, permissions, and advanced multimedia features.
+
+This comparison highlights the improvements and goals of the EarthLens project over existing solutions.

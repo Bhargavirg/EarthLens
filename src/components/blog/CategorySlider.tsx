@@ -18,129 +18,164 @@ const CategorySlider = () => {
       name: "Science",
       image: "https://i.pinimg.com/736x/3d/85/7f/3d857fe040510267884a3c03f78dabbe.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&q=80",
       icon: <Atom className="h-6 w-6" />,
-      link: "/category/science",
+      link: "/register",
       description: "Discoveries and breakthroughs"
     },
     {
       name: "Technology",
       image: "https://images.unsplash.com/photo-1518770660439-4636190af475?ixlib=rb-4.0.3&auto=format&fit=crop&q=80",
       icon: <Rocket className="h-6 w-6" />,
-      link: "/category/technology",
+      link: "/login",
       description: "Innovations and future tech"
     },
     {
       name: "History",
       image: "https://cdn.pixabay.com/photo/2018/05/17/16/03/compass-3408928_1280.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&q=80",
       icon: <History className="h-6 w-6" />,
-      link: "/category/history",
+      link: "/login",
       description: "Our shared human past"
     },
     {
       name: "Culture",
       image: "https://i.pinimg.com/736x/d8/c3/78/d8c37889799640a06408caeaf34a38fa.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&q=80",
       icon: <Globe className="h-6 w-6" />,
-      link: "/category/culture",
+      link: "/login",
       description: "Human traditions worldwide"
     },
     {
       name: "Nature",
       image: "https://i.pinimg.com/736x/1f/81/e6/1f81e6e79e6a6322b1bcea03fab08c95.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&q=80",
       icon: <Leaf className="h-6 w-6" />,
-      link: "/category/nature",
+      link: "/login",
       description: "Wonders of our natural world"
     },
     {
       name: "Wildlife",
       image: "https://images.unsplash.com/photo-1504173010664-32509aeebb62?ixlib=rb-4.0.3&auto=format&fit=crop&q=80",
       icon: <Leaf className="h-6 w-6" />,
-      link: "/category/wildlife",
+      link: "/login",
       description: "Amazing animal species"
     },
     {
       name: "Space",
       image: "https://cdn.pixabay.com/photo/2023/08/16/16/32/ai-generated-8194508_1280.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&q=80",
       icon: <Rocket className="h-6 w-6" />,
-      link: "/category/space",
+      link: "/login",
       description: "Cosmic exploration"
     },
     {
       name: "Art",
       image: "https://i.pinimg.com/736x/5d/5c/25/5d5c2556fcec282d7a82722b8dae5385.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&q=80",
       icon: <Palette className="h-6 w-6" />,
-      link: "/category/art",
+      link: "/login",
       description: "Human creativity & expression"
     },
     {
       name: "Flowers",
       image: "https://i.pinimg.com/736x/d5/5a/8e/d55a8e48bc020292ca8a8b7b0b5bb01a.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&q=80",
       icon: <Flower2 className="h-6 w-6" />,
-      link: "/category/flowers",
+      link: "/login",
       description: "Botanical beauty around us"
     },
     {
       name: "Anime",
       image: "https://i.pinimg.com/736x/9e/07/92/9e0792fa4d1bc15db2e1b1440d0ef66b.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&q=80",
       icon: <Film className="h-6 w-6" />,
-      link: "/category/anime",
+      link: "/login",
       description: "Japanese animation culture"
     },
     {
       name: "Politics",
       image: "https://images.unsplash.com/photo-1541872703-74c5e44368f9?ixlib=rb-4.0.3&auto=format&fit=crop&q=80",
       icon: <Flag className="h-6 w-6" />,
-      link: "/category/politics",
+      link: "/login",
       description: "Global affairs and governance"
     },
     {
       name: "Sports",
       image: "https://i.pinimg.com/736x/4c/ea/6d/4cea6d4a6d970fa15156e5faeb595a4f.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&q=80",
       icon: <Trophy className="h-6 w-6" />,
-      link: "/category/sports",
+      link: "/login",
       description: "Athletic competitions worldwide"
     },
     {
       name: "Stories",
       image: "https://i.pinimg.com/736x/74/dc/eb/74dceb2ac5dc044e3f54ae4325a361a0.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&q=80",
       icon: <StoryIcon className="h-6 w-6" />,
-      link: "/category/stories",
+      link: "/login",
       description: "Compelling narratives and tales"
     },
     {
       name: "Food",
       image: "https://i.pinimg.com/736x/16/92/b3/1692b3193ce168983c05e8f42b2997c6.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&q=80",
       icon: <Utensils className="h-6 w-6" />,
-      link: "/category/food",
+      link: "/login",
       description: "Culinary delights and recipes"
     },
     {
       name: "Literature",
       image: "https://images.unsplash.com/photo-1457369804613-52c61a468e7d?ixlib=rb-4.0.3&auto=format&fit=crop&q=80&w=2500&h=1600",
       icon: <Book className="h-6 w-6" />,
-      link: "/category/literature",
+      link: "/login",
       description: "Books, poems, and written art"
     },
     {
       name: "Travel",
       image: "https://images.unsplash.com/photo-1472396961693-142e6e269027?ixlib=rb-4.0.3&auto=format&fit=crop&q=80&w=2500&h=1600",
       icon: <Map className="h-6 w-6" />,
-      link: "/category/travel",
+      link: "/login",
       description: "Adventures around the globe"
     },
     {
       name: "Marinelife",
       image: "https://images.unsplash.com/photo-1518877593221-1f28583780b4?ixlib=rb-4.0.3&auto=format&fit=crop&q=80&w=2500&h=1600",
       icon: <Ship className="h-6 w-6" />,
-      link: "/category/marinelife",
+      link: "/login",
       description: "Exploring ocean ecosystems"
     },
     {
       name: "Monuments",
       image: "https://i.pinimg.com/736x/b2/0b/97/b20b977813320fcb9524cc8d37a3049c.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&q=80&w=2500&h=1600",
       icon: <Landmark className="h-6 w-6" />,
-      link: "/category/monuments",
+      link: "/login",
       description: "Historical landmarks worldwide"
+    },
+    {
+      name: "Deep Earth Geology",
+      image: "https://cdn.pixabay.com/photo/2016/11/21/17/46/craters-1846775_1280.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&q=80",
+      icon: <BookOpen className="h-6 w-6" />,
+      link: "/category/deep-earth-geology",
+      description: "Explore the Earth's interior and geological wonders"
+    },
+    {
+      name: "Ancient Civilization",
+      image: "https://cdn.pixabay.com/photo/2016/11/19/14/11/ancient-1839467_1280.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&q=80",
+      icon: <BookOpen className="h-6 w-6" />,
+      link: "/category/ancient-civilization",
+      description: "Discover the cradle of human history and culture"
+    },
+    {
+      name: "Climate",
+      image: "https://cdn.pixabay.com/photo/2017/02/27/08/50/cyclone-2102397_1280.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&q=80",
+      icon: <Globe className="h-6 w-6" />,
+      link: "/category/climate",
+      description: "Understand the science and impact of climate change"
+    },
+    {
+      name: "Archeology",
+      image: "https://cdn.pixabay.com/photo/2020/01/30/07/48/hatshepsut-4804575_1280.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&q=80",
+      icon: <History className="h-6 w-6" />,
+      link: "/category/archeology",
+      description: "Uncover ancient artifacts and historical sites"
+    },
+    {
+      name: "Mythology",
+      image: "https://cdn.pixabay.com/photo/2017/04/14/15/49/egypt-2230584_1280.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&q=80",
+      icon: <Flag className="h-6 w-6" />,
+      link: "/category/mythology",
+      description: "Explore myths, legends, and folklore from around the world"
     }
-   
+    
     
   ];
 

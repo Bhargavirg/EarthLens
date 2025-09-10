@@ -73,23 +73,33 @@ const CategoryPage = () => {
       case "stories":
         return "https://cdn.pixabay.com/photo/2015/07/27/20/16/book-863418_1280.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&w=2340&q=80";
       case "travel":
-        return "https://cdn.pixabay.com/photo/2016/11/23/14/51/stone-circles-1853340_1280.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&w=2340&q=80";
+        return "https://plus.unsplash.com/premium_photo-1719943510748-4b4354fbcf56?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D?q=80&w=1121&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D?ixlib=rb-4.0.3&auto=format&fit=crop&w=2340&q=80";
       case "science":
-        return "https://cdn.pixabay.com/photo/2023/03/15/20/48/robots-7855433_1280.jpg?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2340&q=80";
+        return "https://i.pinimg.com/736x/b3/5e/d5/b35ed5a129f24b69822c48dd8fef2cf4.jpg?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2340&q=80";
       case "technology":
         return "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2340&q=80";
       case "history":
         return "https://i.pinimg.com/736x/5d/11/47/5d1147d0747d68d53179235a0362222c.jpg?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2340&q=80";
       case "culture":
-        return "https://cdn.pixabay.com/photo/2024/12/09/16/22/boat-9255590_1280.jpg?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2340&q=80";
+        return "https://images.unsplash.com/photo-1519181245277-cffeb31da2e3?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2340&q=80";
       case "nature":
         return "https://cdn.pixabay.com/photo/2020/11/03/16/13/road-5710320_1280.jpg?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2340&q=80";
       case "space":
         return "https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2340&q=80";
       case "wildlife":
         return "https://images.unsplash.com/photo-1504173010664-32509aeebb62?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2340&q=80";
+       case "deep-earth-geology":
+        return "https://cdn.pixabay.com/photo/2025/05/05/17/23/mountains-9580848_1280.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&q=80";
+       case "ancient-civilization":
+        return "https://cdn.pixabay.com/photo/2015/01/16/11/19/monument-601312_1280.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&q=80";
+       case "climate":
+        return "https://cdn.pixabay.com/photo/2024/03/07/16/15/iceberg-8618870_1280.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&q=80";
+       case "archeology":
+        return "https://cdn.pixabay.com/photo/2022/01/19/19/01/ruins-6950754_1280.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&q=80";
+       case "mythology":
+        return "https://images.unsplash.com/photo-1546778316-dfda79f1c84e?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D?ixlib=rb-4.0.3&auto=format&fit=crop&q=80";
        default:
-        return "https://images.unsplash.com/photo-1496449903678-68ddcb189a24?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2340&q=80";
+        return "https://images.unsplash.com/photo-1505063366573-38928ae5567e?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2340&q=80";
     }
   };
   
@@ -110,6 +120,16 @@ const CategoryPage = () => {
         return <BookOpen className="h-8 w-8" />;
       case "wildlife":
         return <Leaf className="h-8 w-8" />;
+      case "deep-earth-geology":
+        return <BookOpen className="h-8 w-8" />;
+      case "ancient-civilization":
+        return <BookOpen className="h-8 w-8" />;
+      case "climate":
+        return <Globe className="h-8 w-8" />;
+      case "archeology":
+        return <History className="h-8 w-8" />;
+      case "mythology":
+        return <Globe className="h-8 w-8" />;
       default:
         return <Camera className="h-8 w-8" />;
     }
@@ -132,6 +152,16 @@ const CategoryPage = () => {
         return "Venture into the cosmos and unlock the mysteries of the universe beyond our atmosphere.";
       case "wildlife":
         return "Discover the amazing diversity of life on Earth and learn about conservation efforts.";
+      case "deep-earth-geology":
+        return "Explore the Earth's interior and geological wonders.";
+      case "ancient-civilization":
+        return "Discover the cradle of human history and culture.";
+      case "climate":
+        return "Understand the science and impact of climate change.";
+      case "archeology":
+        return "Uncover ancient artifacts and historical sites.";
+      case "mythology":
+        return "Explore myths, legends, and folklore from around the world.";
       default:
         return "Explore fascinating stories and educational content about our world.";
     }
@@ -275,8 +305,8 @@ const CategoryPage = () => {
             <img src="https://cdn.pixabay.com/photo/2023/11/19/14/10/hangzhou-8398789_1280.jpg?auto=format&fit=crop&w=400&q=80" alt="" />
             <img src="https://cdn.pixabay.com/photo/2023/08/15/03/25/great-wall-of-china-8191166_1280.jpg?auto=format&fit=crop&w=400&q=80" alt="" />
             <img src="https://cdn.pixabay.com/photo/2018/02/28/20/19/nature-3188987_1280.jpg?auto=format&fit=crop&w=400&q=80" alt="" />
-            
-           
+            <img src="https://cdn.pixabay.com/photo/2025/03/22/12/58/palm-warbler-9486896_1280.jpg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2?auto=format&fit=crop&w=400&q=80" alt="" />
+           <img src="https://cdn.pixabay.com/photo/2022/09/05/04/53/snake-7433282_1280.jpg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2?auto=format&fit=crop&w=400&q=80" alt="" />
            
            
           </div>

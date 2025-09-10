@@ -31,8 +31,9 @@ const Navbar = () => {
         "science", "technology", "travel", "history", "culture", 
         "nature", "space", "wildlife", "marine-life", "monuments", 
         "literature", "art", "flowers", "food", "anime", 
-        "politics", "sports", "stories","archealogy", "psychology","mythology","deep-earth","ancientcivilizations" ,"biodiversity",
-        "climatechange", "videos"
+        "politics", "sports", "stories",
+        "deep-earth-geology", "ancient-civilization", "climate", "archeology", "mythology",
+        "archeology", "climate", "deep earth geology", "mythology"
       ];
       
       // Check if search query matches any category (case insensitive)
@@ -164,6 +165,31 @@ const Navbar = () => {
                     Stories
                   </Link>
                 </DropdownMenuItem>
+                <DropdownMenuItem asChild>
+                  <Link to="/category/deep-earth-geology" className="flex items-center w-full cursor-pointer">
+                    Deep Earth Geology
+                  </Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild>
+                  <Link to="/category/ancient-civilization" className="flex items-center w-full cursor-pointer">
+                    Ancient Civilization
+                  </Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild>
+                  <Link to="/category/climate" className="flex items-center w-full cursor-pointer">
+                    Climate
+                  </Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild>
+                  <Link to="/category/archeology" className="flex items-center w-full cursor-pointer">
+                    Archeology
+                  </Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild>
+                  <Link to="/category/mythology" className="flex items-center w-full cursor-pointer">
+                    Mythology
+                  </Link>
+                </DropdownMenuItem>
               </DropdownMenuContent>
             </DropdownMenu>
           </div>
@@ -204,12 +230,13 @@ const Navbar = () => {
 
             <Button 
               variant="ghost"
-              onClick={() => navigate('/join-community')}
+              onClick={() => navigate('/image-search')}
               className="hidden md:flex items-center gap-1"
             >
               <Users className="h-4 w-4 mr-1" />
-              Join
+              Visual Hunt
             </Button>
+           
 
             <Button 
               variant="ghost"
@@ -247,7 +274,7 @@ const Navbar = () => {
                   Login
                 </Button>
                 <Button 
-                  variant="default"
+                  variant="default" 
                   onClick={() => navigate('/register')}
                   className="hidden md:flex bg-sky-500 hover:bg-sky-600 text-white"
                 >

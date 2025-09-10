@@ -35,7 +35,7 @@ export const mockData: BlogData = {
     id: "1",
     title: "The Hidden Wonders of the Amazon Rainforest",
     excerpt: "Explore the incredible biodiversity and ecological importance of Earth's largest rainforest ecosystem.",
-    coverImage: "https://images.unsplash.com/photo-1569097756865-19de5f64d335",
+    coverImage: "https://cdn.pixabay.com/photo/2024/06/21/12/45/lake-8844310_1280.jpg",
     category: "nature",
     subCategory: "ecosystems",
     author: {
@@ -217,7 +217,7 @@ export const mockData: BlogData = {
         id: "13",
         title: "The Age of Exploration: When Europe Discovered the World",
         excerpt: "The voyages, technologies, and motivations behind history's greatest era of discovery.",
-        coverImage: "https://images.unsplash.com/photo-1526259037230-f4f3e391cec9",
+        coverImage: "https://cdn.pixabay.com/photo/2019/11/08/18/16/matera-4612016_1280.jpg",
         category: "history",
         subCategory: "exploration",
         author: {
@@ -231,7 +231,7 @@ export const mockData: BlogData = {
         id: "14",
         title: "World War II: Causes, Events, and Aftermath",
         excerpt: "Understanding the most destructive conflict in human history and its lasting impact.",
-        coverImage: "https://images.unsplash.com/photo-1580130379624-3a069adbf8bc",
+        coverImage: "https://cdn.pixabay.com/photo/2012/10/25/23/04/fluzeugtraeger-62822_1280.jpg",
         category: "history",
         subCategory: "modern-history",
         author: {

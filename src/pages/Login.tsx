@@ -14,11 +14,34 @@ import CategorySlider from "@/components/blog/CategorySlider";
 const Login = () => {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+  const [showPassword, setShowPassword] = useState(false);
+  const [passwordVisible, setPasswordVisible] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
   const navigate = useNavigate();
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+
+    // Email format validation
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(email)) {
+      toast({
+        title: "Invalid Email",
+        description: "Please enter a valid email address.",
+        variant: "destructive",
+      });
+      return;
+    }
+
+    if (password.length > 8) {
+      toast({
+        title: "Invalid credentials",
+        description: "Invalid credential",
+        variant: "destructive",
+      });
+      return;
+    }
+
     setIsLoading(true);
 
     // In a real app, this would connect to an authentication service
@@ -66,8 +89,22 @@ const Login = () => {
       <div 
         className="h-screen w-screen flex items-center justify-center bg-cover bg-center"
         style={{ 
-          backgroundImage: "url(https://cdn.pixabay.com/photo/2023/10/26/08/24/autumn-8342089_1280.jpg?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2340&q=80)", backgroundSize: "cover", backgroundPosition: "center" 
-         
+          backgroundImage: "url(https://i.pinimg.com/736x/6d/7b/74/6d7b745a11acb093d2f8d6f17c7a8b91.jpg?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2340&q=80)", backgroundSize: "cover", backgroundPosition: "center" 
+         //https://cdn.pixabay.com/photo/2023/10/26/08/24/autumn-8342089_1280.jpg
+         //https://i.pinimg.com/736x/90/b9/83/90b983709f9041d138663c2271af5ae1.jpg
+         //https://i.pinimg.com/736x/6e/b0/e5/6eb0e58985e90458f72a9c1012c94706.jpg
+         //https://i.pinimg.com/736x/b9/fa/19/b9fa197d84f4c2256843e26be5fe8878.jpg
+         //https://i.pinimg.com/736x/24/6a/fc/246afc34865c988181183452159a5a27.jpg
+         //https://i.pinimg.com/736x/e7/58/8a/e7588a34769f5ca6951a221fde79efb3.jpg
+         //https://i.pinimg.com/736x/6d/7b/74/6d7b745a11acb093d2f8d6f17c7a8b91.jpg
+         //https://i.pinimg.com/736x/4c/2a/97/4c2a97b4d6aa626e065c1b7bbe98b492.jpg
+         //https://i.pinimg.com/736x/48/9d/98/489d983cc2b738d638e4928f7f2837ea.jpg
+         //https://i.pinimg.com/736x/26/cd/40/26cd402f9e6e4d3dd479b3668d5a8469.jpg
+         //https://i.pinimg.com/736x/65/7d/e7/657de7ab3ad2ddff08ae2d9cff3a484a.jpg
+         //https://i.pinimg.com/736x/1d/f3/5e/1df35e9d7c727b7ff57f6a42f9421bb5.jpg
+         //https://i.pinimg.com/736x/29/32/d8/2932d8538cb052a7b2e6fe10ea01dcb1.jpg
+         //https://i.pinimg.com/736x/10/f9/0a/10f90a78e074a1326a619c1517010b86.jpg
+         //https://i.pinimg.com/736x/6d/7b/74/6d7b745a11acb093d2f8d6f17c7a8b91.jpg
         }}
       >
         <div className="w-full flex">
@@ -159,14 +196,35 @@ const Login = () => {
                         Forgot password?
                       </Link>
                     </div>
-                    <Input
-                      id="password"
-                      type="password"
-                      value={password}
-                      onChange={(e) => setPassword(e.target.value)}
-                      required
-                      className="bg-white/50 dark:bg-gray-900/50"
-                    />
+                    <div className="relative">
+                      <Input
+                        id="password"
+                        type={passwordVisible ? "text" : "password"}
+                        value={password}
+                        onChange={(e) => setPassword(e.target.value)}
+                        required
+                        className="bg-white/50 dark:bg-gray-900/50 pr-10"
+                      />
+                      <button
+                        type="button"
+                        onClick={() => setPasswordVisible(!passwordVisible)}
+                        className="absolute inset-y-0 right-0 pr-3 flex items-center text-gray-500"
+                        tabIndex={-1}
+                        aria-label={passwordVisible ? "Hide password" : "Show password"}
+                      >
+                        {passwordVisible ? (
+                          <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                            <path strokeLinecap="round" strokeLinejoin="round" d="M13.875 18.825A10.05 10.05 0 0112 19c-5.523 0-10-4.477-10-10a9.96 9.96 0 012.175-6.125M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                            <path strokeLinecap="round" strokeLinejoin="round" d="M3 3l18 18" />
+                          </svg>
+                        ) : (
+                          <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                            <path strokeLinecap="round" strokeLinejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                            <path strokeLinecap="round" strokeLinejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.477 0 8.268 2.943 9.542 7-1.274 4.057-5.065 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                          </svg>
+                        )}
+                      </button>
+                    </div>
                   </div>
                   
                   <div className="flex items-center space-x-2">

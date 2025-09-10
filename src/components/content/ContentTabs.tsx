@@ -16,16 +16,6 @@ interface ContentTabsProps {
   setCoverImage: (value: string) => void;
   images: string[];
   setImages: (images: string[]) => void;
-  videoUrl: string;
-  setVideoUrl: (url: string) => void;
-  videoType: "youtube" | "vimeo" | "mp4" | "other";
-  setVideoType: (type: "youtube" | "vimeo" | "mp4" | "other") => void;
-  sampleVideos: {
-    title: string;
-    src: string;
-    type: "youtube" | "vimeo" | "mp4" | "other";
-    description: string;
-  }[];
 }
 
 const ContentTabs = ({
@@ -35,19 +25,9 @@ const ContentTabs = ({
   setCoverImage,
   images,
   setImages,
-  videoUrl,
-  setVideoUrl,
-  videoType,
-  setVideoType,
-  sampleVideos
 }: ContentTabsProps) => {
   const handleImagesSelected = (imageUrls: string[]) => {
     setImages(imageUrls);
-  };
-
-  const handleVideoSelected = (url: string, type: "youtube" | "vimeo" | "mp4" | "other") => {
-    setVideoUrl(url);
-    setVideoType(type);
   };
 
   return (
@@ -55,7 +35,7 @@ const ContentTabs = ({
       <h3 className="text-xl font-semibold border-b pb-2">Content</h3>
       
       <Tabs defaultValue="text">
-        <TabsList className="grid grid-cols-3">
+        <TabsList className="grid grid-cols-2">
           <TabsTrigger value="text" className="flex items-center gap-2">
             <FileText className="h-4 w-4" />
             Text
@@ -63,10 +43,6 @@ const ContentTabs = ({
           <TabsTrigger value="images" className="flex items-center gap-2">
             <Camera className="h-4 w-4" />
             Images
-          </TabsTrigger>
-          <TabsTrigger value="video" className="flex items-center gap-2">
-            <Video className="h-4 w-4" />
-            Video
           </TabsTrigger>
         </TabsList>
         
@@ -159,51 +135,9 @@ const ContentTabs = ({
               <Label>Additional Images</Label>
               <MediaUploader
                 onImagesSelected={handleImagesSelected}
-                onVideoSelected={handleVideoSelected}
+                onVideoSelected={() => {}}
                 maxImages={10}
               />
-            </div>
-          </div>
-        </TabsContent>
-        
-        <TabsContent value="video" className="pt-4 space-y-4">
-          <div className="space-y-2">
-            <Label>Video Content</Label>
-            <p className="text-sm text-gray-500 mb-4">
-              Add a video to enhance your educational content. You can use YouTube, Vimeo, Pixabay or upload directly from your device.
-            </p>
-            
-            <MediaUploader
-              onImagesSelected={handleImagesSelected}
-              onVideoSelected={handleVideoSelected}
-              maxImages={0}
-            />
-            
-            {videoUrl && (
-              <div className="mt-4">
-                <h4 className="font-medium mb-2">Video Preview</h4>
-                <VideoEmbed 
-                  src={videoUrl} 
-                  type={videoType} 
-                  title="Your uploaded video" 
-                />
-              </div>
-            )}
-            
-            <div className="mt-8 space-y-4">
-              <h4 className="font-medium mb-2 text-lg border-b pb-2">Featured Educational Videos</h4>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                {sampleVideos.map((video, index) => (
-                  <div key={index} className="border rounded-lg p-3">
-                    <VideoEmbed 
-                      src={video.src} 
-                      type={video.type} 
-                      title={video.title} 
-                      description={video.description}
-                    />
-                  </div>
-                ))}
-              </div>
             </div>
           </div>
         </TabsContent>

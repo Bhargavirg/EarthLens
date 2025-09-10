@@ -1,0 +1,75 @@
+@startuml
+title Data Model Diagram
+
+entity BlogPost {
+  * id : string
+  * title : string
+  * excerpt : string
+  * coverImage : string
+  * screenSizeImage : string [optional]
+  * category : string
+  * subCategory : string [optional]
+  * publishedAt : string
+  * updatedAt : string [optional]
+  * mainContentData : string [optional]
+}
+
+entity Author {
+  * name : string
+  * avatar : string
+  * credentials : string [optional]
+}
+
+entity EducationalContent {
+  * difficulty : string
+  * ageGroup : string [optional]
+  * learningObjectives : string[] [optional]
+  * keywords : string[] [optional]
+}
+
+entity Post {
+  * id : number
+  * content : string
+  * username : string
+  * avatarUrl : string
+  * timestamp : string
+  * liked : boolean
+  * likesCount : number
+}
+
+entity Comment {
+  * id : number
+  * text : string
+  * username : string
+  * avatarUrl : string
+  * timestamp : string
+}
+
+entity MediaContent {
+  * type : string
+  * url : string
+  * caption : string [optional]
+  * source : string [optional]
+  * credit : string [optional]
+}
+
+entity GalleryContent {
+  * images : string[]
+  * captions : string[] [optional]
+  * sources : string[] [optional]
+  * credits : string[] [optional]
+}
+
+entity VideoContent {
+  * src : string
+  * type : string
+  * title : string [optional]
+  * description : string [optional]
+  * transcript : string [optional]
+}
+
+BlogPost ||--o{ Author : "has author"
+BlogPost ||--o{ EducationalContent : "has educationalContent"
+Post ||--o{ Comment : "has comments"
+
+@enduml

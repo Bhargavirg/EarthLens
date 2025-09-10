@@ -15,7 +15,7 @@ const VideosPage = () => {
       title: "Secrets of the Deep Ocean",
       description: "Explore the mysteries of the deepest parts of our oceans",
       thumbnail: "https://images.unsplash.com/photo-1518837695005-2083093ee35b?ixlib=rb-4.0.3&auto=format&fit=crop&w=2340&q=80",
-      embedId: "dIiO8bhqZxQ",
+      embedId: "cdDLQFr52w4",
       duration: "12:45",
       category: "Nature"
     },
@@ -24,7 +24,7 @@ const VideosPage = () => {
       title: "Wonders of the Amazon Rainforest",
       description: "Journey through the most biodiverse ecosystem on Earth",
       thumbnail: "https://images.unsplash.com/photo-1516426122078-c23e76319801?ixlib=rb-4.0.3&auto=format&fit=crop&w=2340&q=80",
-      embedId: "JEGYpEcHSbw",
+      embedId: "35npVaFGHMY",
       duration: "15:20",
       category: "Wildlife"
     },
@@ -33,7 +33,7 @@ const VideosPage = () => {
       title: "Ancient Monuments: Lost Civilizations",
       description: "Uncovering the mysteries of ancient architectural marvels",
       thumbnail: "https://images.unsplash.com/photo-1562979314-bee7453e911c?ixlib=rb-4.0.3&auto=format&fit=crop&w=2340&q=80",
-      embedId: "rRi-IjrG-dc",
+      embedId: "rTDaZoDDW5g",
       duration: "18:30",
       category: "History"
     },
@@ -42,7 +42,17 @@ const VideosPage = () => {
       title: "Space Exploration: Journey to the Stars",
       description: "The latest discoveries in astronomy and space exploration",
       thumbnail: "https://images.unsplash.com/photo-1462332420958-a05d1e002413?ixlib=rb-4.0.3&auto=format&fit=crop&w=2340&q=80",
-      embedId: "GoW8Tf7hTGA",
+      embedId: "uD4izuDMUQA",
+      duration: "21:15",
+      category: "Space"
+    },
+    
+    {
+      id: "v4",
+      title: "Space Exploration: Journey to the Stars",
+      description: "The latest discoveries in astronomy and space exploration",
+      thumbnail: "https://images.unsplash.com/photo-1462332420958-a05d1e002413?ixlib=rb-4.0.3&auto=format&fit=crop&w=2340&q=80",
+      embedId: "KBYSpR8N6pc",
       duration: "21:15",
       category: "Space"
     },
@@ -51,7 +61,7 @@ const VideosPage = () => {
       title: "The Art of Traditional Japanese Cuisine",
       description: "Exploring the techniques and philosophy behind Japanese cooking",
       thumbnail: "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?ixlib=rb-4.0.3&auto=format&fit=crop&w=2340&q=80",
-      embedId: "M-7KUpW7ORI",
+      embedId: "u9WIcIJ0pZU",
       duration: "14:50",
       category: "Food"
     },
@@ -60,10 +70,85 @@ const VideosPage = () => {
       title: "Cultural Festivals Around the World",
       description: "Celebrating diversity through traditional festivals",
       thumbnail: "https://images.unsplash.com/photo-1604342427969-5f06aa2e60c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=2340&q=80",
-      embedId: "QOaYtf61tGo",
+      embedId: "S1-17TeZvV0",
       duration: "16:40",
       category: "Culture"
+    },
+    {
+      id: "v6",
+      title: "Cultural Festivals Around the World",
+      description: "Celebrating diversity through traditional festivals",
+      thumbnail: "https://images.unsplash.com/photo-1604342427969-5f06aa2e60c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=2340&q=80",
+      embedId: "egDIqKLt2L4",
+      duration: "16:40",
+      category: "Culture"
+    },
+    {
+      id: "v7",
+      title: "The Science of Climate Change",
+      description: "Understanding the impact of climate change on our planet",
+      thumbnail: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&auto=format&fit=crop&w=2340&q=80",
+      embedId: "emTPIBDBb0A",
+      duration: "13:10",
+      category: "Environment"
+    },
+    {
+      id: "v8",
+      title: "Innovations in Renewable Energy",
+      description: "Exploring the latest advancements in renewable energy technologies",
+      thumbnail: "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?ixlib=rb-4.0.3&auto=format&fit=crop&w=2340&q=80",
+      embedId: "1gukvtH_a3I",
+      duration: "16:45",
+      category: "Technology"
+    },
+    {
+      id: "v9",
+      title: "The History of Space Travel",
+      description: "A look back at the milestones in human space exploration",
+      thumbnail: "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?ixlib=rb-4.0.3&auto=format&fit=crop&w=2340&q=80",
+      embedId: "xDyomxfPmkM",
+      duration: "19:30",
+      category: "Space"
+    },
+    
+    {
+      id: "v10",
+      title: "The History of Space Travel",
+      description: "A look back at the milestones in human space exploration",
+      thumbnail: "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?ixlib=rb-4.0.3&auto=format&fit=crop&w=2340&q=80",
+      embedId: "Te7U6ZkwIkI",
+      duration: "19:30",
+      category: "Space"
+    },
+     {
+      id: "v10",
+      title: "The History of Space Travel",
+      description: "A look back at the milestones in human space exploration",
+      thumbnail: "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?ixlib=rb-4.0.3&auto=format&fit=crop&w=2340&q=80",
+      embedId: "4M-4M4LyUB0",
+      duration: "19:30",
+      category: "Space"
+    },
+    {
+      id: "v11",
+      title: "The Wonders of the Human Body",
+      description: "An in-depth look at the systems that keep us alive",
+      thumbnail: "https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0?ixlib=rb-4.0.3&auto=format&fit=crop&w=2340&q=80",
+      embedId: "GfO-3Oir-qM",
+      duration: "17:20",
+      category: "Health"
+    },
+    {
+      id: "v12",
+      title: "Exploring Ancient Civilizations",
+      description: "A journey through the great civilizations of the past",
+      thumbnail: "https://images.unsplash.com/photo-1521747116042-5a810fda9664?ixlib=rb-4.0.3&auto=format&fit=crop&w=2340&q=80",
+      embedId: "QkZy1c7e8hE",
+      duration: "20:05",
+      category: "History"
     }
+
+    
   ];
 
   return (
@@ -86,7 +171,7 @@ const VideosPage = () => {
           <div className="bg-black rounded-lg overflow-hidden shadow-xl">
             <div className="aspect-video">
               <iframe 
-                src="https://www.youtube.com/embed/dIiO8bhqZxQ" 
+                src="https://www.youtube.com/embed/3-DkZLyU0DU" 
                 title="Earth's Natural Wonders"
                 className="w-full h-full"
                 frameBorder="0"
@@ -118,25 +203,19 @@ const VideosPage = () => {
               transition={{ duration: 0.3 }}
             >
               <div className="relative">
-                <img 
-                  src={video.thumbnail} 
-                  alt={video.title} 
-                  className="w-full aspect-video object-cover"
+              <div className="aspect-video w-full">
+                <iframe
+                  src={`https://www.youtube.com/embed/${video.embedId}`}
+                  title={video.title}
+                  className="w-full h-full"
+                  frameBorder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
                 />
-                <div className="absolute inset-0 bg-black/30 flex items-center justify-center">
-                  <Button 
-                    size="icon" 
-                    className="rounded-full w-12 h-12 bg-sky-500/90 hover:bg-sky-600 text-white"
-                    asChild
-                  >
-                    <Link to={`/video/${video.id}`}>
-                      <Play className="w-6 h-6" />
-                    </Link>
-                  </Button>
-                </div>
-                <div className="absolute bottom-2 right-2 bg-black/70 text-white text-xs px-2 py-1 rounded">
-                  {video.duration}
-                </div>
+              </div>
+              <div className="absolute bottom-2 right-2 bg-black/70 text-white text-xs px-2 py-1 rounded">
+                {video.duration}
+              </div>
               </div>
               <div className="p-4 flex-1 flex flex-col">
                 <h3 className="font-semibold text-lg mb-1">{video.title}</h3>

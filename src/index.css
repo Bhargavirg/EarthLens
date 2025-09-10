@@ -106,9 +106,19 @@
 
 @layer components {
   .footer-bg-image {
-    background-image: url('https://cdn.pixabay.com/photo/2024/05/15/01/38/feather-8762426_1280.jpg');
+    background-image: url('https://i.pinimg.com/736x/76/35/97/7635976ab877363b3b08882c25c7bd12.jpg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
   }
+  .share-a-thought-bg {
+  background-image: url('https://i.pinimg.com/736x/66/c8/41/66c8416a61d2228679d6ed2a552349b9.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  min-height: 100vh;
+  position: relative;
+}
+
 }

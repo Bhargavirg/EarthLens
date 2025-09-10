@@ -9,9 +9,16 @@ import { v4 as uuidv4 } from 'uuid';
 import PageHeader from "@/components/content/PageHeader";
 import ContentForm from "@/components/content/ContentForm";
 
-// Define the CategoryType to match the BlogPost interface
-type CategoryType = "science" | "technology" | "history" | "culture" | "nature" | "space" | "wildlife" | 
-  "travel" | "marinelife" | "monuments" | "literature" | "art" | "flowers" | "food" | "anime" | "politics" | "sports" | "stories";
+
+  // Define the CategoryType to match the BlogPost interface
+  type CategoryType = "science" | "technology" | "history" | "culture" | "nature" | "space" | "wildlife" | 
+    "travel" | "marinelife" | "monuments" | "literature" | "art" | "flowers" | "food" | "anime" | "politics" | "sports" | "stories";
+
+  // Extend BlogPost interface to include videoUrl and videoType
+  interface ExtendedBlogPost extends BlogPost {
+    videoUrl?: string;
+    videoType?: "youtube" | "vimeo" | "mp4" | "other";
+  }
 
 const AddContent = () => {
   const navigate = useNavigate();
@@ -29,16 +36,39 @@ const AddContent = () => {
   const [originalPost, setOriginalPost] = useState<BlogPost | null>(null);
   
   // Current user info - in a real app, this would come from authentication
-  const currentUser = {
-    id: localStorage.getItem('userId') || "user-123", // Simulate logged in user
-    name: localStorage.getItem('userName') || "User Contributor",
-    avatar: "https://i.pravatar.cc/150?img=32"
-  };
+  const fixedUsers = [
+    { id: "user-1", name: "Bhargavi", avatar: "https://i.pravatar.cc/150?img=10" },
+    { id: "user-2", name: "Poorvika", avatar: "https://i.pravatar.cc/150?img=11" },
+    { id: "user-3", name: "Harshith", avatar: "https://i.pravatar.cc/150?img=12" },
+    { id: "user-4", name: "Mythri", avatar: "https://i.pravatar.cc/150?img=13" },
+  ];
+
+  // Simulate logged in user by picking one fixed user randomly
+  const currentUser = fixedUsers[Math.floor(Math.random() * fixedUsers.length)];
+  
+  // Remove previous localStorage fallback for name and id
+  // const currentUser = {
+  //   id: localStorage.getItem('userId') || "user-123", // Simulate logged in user
+  //   name: localStorage.getItem('userName') || "User Contributor",
+  //   avatar: "https://i.pravatar.cc/150?img=32"
+  // };
   
   // Media states
   const [images, setImages] = useState<string[]>([]);
   const [videoUrl, setVideoUrl] = useState("");
   const [videoType, setVideoType] = useState<"youtube" | "vimeo" | "mp4" | "other">("youtube");
+  const [videoFile, setVideoFile] = useState<File | null>(null);
+
+  // Handler for video file selection
+  const handleVideoFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    if (e.target.files && e.target.files.length > 0) {
+      const file = e.target.files[0];
+      setVideoFile(file);
+      const localUrl = URL.createObjectURL(file);
+      setVideoUrl(localUrl);
+      setVideoType("mp4");
+    }
+  };
   
   // Educational metadata
   const [educationalMetadata, setEducationalMetadata] = useState<EducationalMetadata>({
@@ -199,40 +229,47 @@ const AddContent = () => {
     
     setIsSubmitting(true);
 
-    // Prepare post object
-    const postData: BlogPost = isEditMode && originalPost ? 
-      { 
-        ...originalPost,
-        title,
-        excerpt: description || `${mainContent.substring(0, 120)}...`,
-        coverImage: coverImage || originalPost.coverImage,
-        category,
-        subCategory: tags.split(',')[0] || undefined,
-        educationalContent: educationalMetadata.difficulty ? {
-          difficulty: educationalMetadata.difficulty,
-          ageGroup: educationalMetadata.ageRange, 
-          learningObjectives: []
-        } : undefined,
-        updatedAt: new Date().toISOString()
-      } : 
-      {
-        id: uuidv4(),
-        title: title,
-        excerpt: description || `${mainContent.substring(0, 120)}...`,
-        coverImage: coverImage || "https://images.unsplash.com/photo-1557683316-973673baf926",
-        category: category,
-        author: {
-          name: currentUser.name,
-          avatar: currentUser.avatar,
-        },
-        publishedAt: new Date().toISOString(),
-        subCategory: tags.split(',')[0] || undefined,
-        educationalContent: educationalMetadata.difficulty ? {
-          difficulty: educationalMetadata.difficulty,
-          ageGroup: educationalMetadata.ageRange, 
-          learningObjectives: []
-        } : undefined
-      };
+      // Prepare post object
+      const postData: ExtendedBlogPost = isEditMode && originalPost ? 
+        { 
+          ...originalPost,
+          title,
+          excerpt: description || `${mainContent.substring(0, 120)}...`,
+          mainContentData: mainContent,
+          coverImage: coverImage || originalPost.coverImage,
+          category,
+          subCategory: tags.split(',')[0] || undefined,
+          educationalContent: educationalMetadata.difficulty ? {
+            difficulty: educationalMetadata.difficulty,
+            ageGroup: educationalMetadata.ageRange, 
+            learningObjectives: []
+          } : undefined,
+          videoUrl: videoUrl,
+          videoType: videoType,
+          updatedAt: new Date().toISOString()
+        } : 
+        {
+          id: uuidv4(),
+          title: title,
+          excerpt: description || `${mainContent.substring(0, 120)}...`,
+          mainContentData: mainContent,
+          coverImage: coverImage || "https://images.unsplash.com/photo-1557683316-973673baf926",
+          category: category,
+          author: {
+            name: currentUser.name,
+            avatar: currentUser.avatar,
+          },
+          publishedAt: new Date().toISOString(),
+          subCategory: tags.split(',')[0] || undefined,
+          educationalContent: educationalMetadata.difficulty ? {
+            difficulty: educationalMetadata.difficulty,
+            ageGroup: educationalMetadata.ageRange, 
+            learningObjectives: []
+          } : undefined,
+          videoUrl: videoUrl,
+          videoType: videoType,
+        };
+
 
     try {
       // In a real app, this would be an API call to save or update the post

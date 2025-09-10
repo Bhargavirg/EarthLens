@@ -93,6 +93,15 @@ const Footer = () => {
           <p className="text-sm text-black">
             © {new Date().getFullYear()} BlogVista. All rights reserved.
           </p>
+          <Link to="/shareathought">
+            <Button 
+              variant="default" 
+              size="lg" 
+              className="mt-4 md:mt-0 flex items-center gap-2 bg-blue-600 text-white hover:bg-blue-700"
+            >
+              <span>Share a Thought</span>
+            </Button>
+          </Link>
           <Button 
             variant="ghost" 
             size="sm" 

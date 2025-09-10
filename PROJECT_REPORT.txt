@@ -1,0 +1,104 @@
+Project Report: Earth Lens
+
+Chapter 1: Introduction
+
+1.1 Project Overview
+Earth Lens is a web application built using modern web technologies including React, TypeScript, Vite, Tailwind CSS, and shadcn-ui.
+ The platform provides a rich content experience with various categories such as science, technology, travel, history, culture, and more.
+  It features user authentication, content creation, image search, and community engagement functionalities.
+
+1.2 Market Opportunity
+To be provided by the project stakeholders.
+
+1.3 Unique Selling Proposition
+To be provided by the project stakeholders.
+
+1.4 Business Model
+To be provided by the project stakeholders.
+
+1.5 Vision and Goals
+To be provided by the project stakeholders.
+
+Chapter 2: System Study
+
+2.1 Existing System
+Information about existing systems in the domain should be provided here.
+
+2.2 Proposed System
+Earth Lens proposes a modern, user-friendly platform for sharing and discovering content across diverse categories with enhanced search and community features.
+
+Chapter 3: Language Description
+
+3.1 HTML
+The project uses HTML as the markup language for structuring web pages, embedded within React components.
+
+3.2 CSS
+Styling is primarily done using Tailwind CSS, a utility-first CSS framework, along with custom CSS modules.
+
+3.3 PHP
+No PHP usage detected in the current project codebase.
+
+Chapter 4: Software Requirements Specification
+
+4.1 Hardware Requirements
+To be specified based on deployment environment.
+
+4.2 Software Requirements
+- Node.js and npm for development and build
+- Modern web browser for client access
+- React and related libraries as dependencies
+
+Chapter 5: System Design
+
+5.1 ER Diagram
+ER Diagram to be created and included here.
+
+5.2 Data Flow Diagram (DFD)
+DFD to be created and included here.
+
+Chapter 6: Implementation
+
+6.1 Index Page
+The Index page serves as the home page, providing access to various content categories and featured sections.
+
+6.2 Login Module
+User authentication is handled via dedicated Login and Register pages.
+
+6.3 Donor
+Not applicable or to be detailed if relevant.
+
+6.4 Admin
+Admin functionalities include content management accessible via the Dashboard.
+
+6.5 NGO
+Not applicable or to be detailed if relevant.
+
+Chapter 7: Applications
+Earth Lens serves as a content sharing and discovery platform with applications in education, entertainment, and community engagement.
+
+Chapter 8: Advantages & Disadvantages
+
+Advantages
+- Modern tech stack with React and TypeScript
+- Responsive design with Tailwind CSS
+- Rich content categories and search capabilities
+- Community features and user-generated content
+
+Disadvantages
+- Some features may require further development and testing
+- Deployment and scalability considerations need to be addressed
+
+Chapter 9: Future Scope
+- Integration of advanced search and recommendation systems
+- Mobile app development
+- Enhanced community interaction features
+- Support for additional media types and formats
+
+Chapter 10: Conclusion
+Earth Lens is a promising platform leveraging modern web technologies to provide a rich and engaging content experience. With further development and refinement, it can serve diverse user needs effectively.
+
+Chapter 11: Bibliography
+To be provided.
+
+---
+This report was generated based on the current project codebase and available documentation.

@@ -1,0 +1,83 @@
+@startuml
+title Class Diagram
+
+class BlogPost {
+  - id : string
+  - title : string
+  - excerpt : string
+  - coverImage : string
+  - screenSizeImage : string
+  - category : string
+  - subCategory : string
+  - publishedAt : string
+  - updatedAt : string
+  - mainContentData : string
+  + author : Author
+  + educationalContent : EducationalContent
+}
+
+class Author {
+  - name : string
+  - avatar : string
+  - credentials : string
+}
+
+class EducationalContent {
+  - difficulty : string
+  - ageGroup : string
+  - learningObjectives : string[]
+  - keywords : string[]
+}
+
+class ExtendedBlogPost {
+  - videoUrl : string
+  - videoType : string
+}
+
+class Post {
+  - id : number
+  - content : string
+  - username : string
+  - avatarUrl : string
+  - timestamp : string
+  - liked : boolean
+  - likesCount : number
+  + comments : Comment[]
+}
+
+class Comment {
+  - id : number
+  - text : string
+  - username : string
+  - avatarUrl : string
+  - timestamp : string
+}
+
+class MediaContent {
+  - type : string
+  - url : string
+  - caption : string
+  - source : string
+  - credit : string
+}
+
+class GalleryContent {
+  - images : string[]
+  - captions : string[]
+  - sources : string[]
+  - credits : string[]
+}
+
+class VideoContent {
+  - src : string
+  - type : string
+  - title : string
+  - description : string
+  - transcript : string
+}
+
+BlogPost "1" *-- "1" Author : has
+BlogPost "1" *-- "0..1" EducationalContent : has
+ExtendedBlogPost --|> BlogPost
+Post "1" *-- "*" Comment : has
+@enduml

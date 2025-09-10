@@ -1,0 +1,31 @@
+<Link
+              to="/category/videos"
+              className="inline-block bg-sky-500 hover:bg-sky-600 text-white font-semibold py-4 px-8 rounded-md shadow-lg transition-colors"
+            >
+              Watch Video
+            </Link>
+            <Link
+              to="/category/audios"
+              className="inline-block bg-sky-500 hover:bg-sky-600 text-white font-semibold py-4 px-8 rounded-md shadow-lg transition-colors"
+            >
+              Listen to Audios
+            </Link>
+          </div>
+=======
+          <div className="mt-8 flex flex-row justify-center items-center space-x-4">
+            <Link
+              to="/category/videos"
+              className="inline-block bg-sky-500 hover:bg-sky-600 text-white font-semibold py-4 px-8 rounded-md shadow-lg transition-colors"
+            >
+              Watch Video
+            </Link>
+            <Link to="/add-content" className="inline-block bg-sky-500 hover:bg-sky-600 text-white font-semibold py-4 px-8 rounded-md shadow-lg transition-colors">
+              Add Content
+            </Link>
+            <Link
+              to="/category/audios"
+              className="inline-block bg-sky-500 hover:bg-sky-600 text-white font-semibold py-4 px-8 rounded-md shadow-lg transition-colors"
+            >
+              Listen to Audios
+            </Link>
+          </div>

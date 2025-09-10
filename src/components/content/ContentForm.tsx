@@ -6,9 +6,7 @@ import ContentTabs from "./ContentTabs";
 import ContentFormActions from "./ContentFormActions";
 import { EducationalMetadata } from "@/types/mediaTypes";
 
-// Define the CategoryType to match the BlogPost interface
-type CategoryType = "science" | "technology" | "history" | "culture" | "nature" | "space" | "wildlife" | 
-  "travel" | "marinelife" | "monuments" | "literature" | "art" | "flowers" | "food" | "anime" | "politics" | "sports" | "stories";
+import { CategoryType } from "@/types/categoryTypes";
 
 interface ContentFormProps {
   title: string;
@@ -27,19 +25,9 @@ interface ContentFormProps {
   setCoverImage: (value: string) => void;
   images: string[];
   setImages: (images: string[]) => void;
-  videoUrl: string;
-  setVideoUrl: (url: string) => void;
-  videoType: "youtube" | "vimeo" | "mp4" | "other";
-  setVideoType: (type: "youtube" | "vimeo" | "mp4" | "other") => void;
   educationalMetadata: EducationalMetadata;
   setEducationalMetadata: (metadata: EducationalMetadata) => void;
   isSubmitting: boolean;
-  sampleVideos: {
-    title: string;
-    src: string;
-    type: "youtube" | "vimeo" | "mp4" | "other";
-    description: string;
-  }[];
   handleSubmit: (e: FormEvent, isDraft?: boolean) => void;
   isEditMode?: boolean;
   onDelete?: (e: MouseEvent) => void;
@@ -64,14 +52,9 @@ const ContentForm = ({
   setCoverImage,
   images,
   setImages,
-  videoUrl,
-  setVideoUrl,
-  videoType,
-  setVideoType,
   educationalMetadata,
   setEducationalMetadata,
   isSubmitting,
-  sampleVideos,
   handleSubmit,
   isEditMode = false,
   onDelete,
@@ -114,11 +97,6 @@ const ContentForm = ({
           setCoverImage={setCoverImage}
           images={images}
           setImages={setImages}
-          videoUrl={videoUrl}
-          setVideoUrl={setVideoUrl}
-          videoType={videoType}
-          setVideoType={setVideoType}
-          sampleVideos={sampleVideos}
         />
       </div>
       

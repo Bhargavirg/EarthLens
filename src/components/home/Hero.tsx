@@ -47,6 +47,13 @@ const Hero = () => {
             transition={{ duration: 0.6, delay: 0.4 }}
             className="flex flex-col sm:flex-row justify-center gap-4 mt-8"
           >
+            <Button
+              onClick={() => navigate('/magazine')}
+              size="lg"
+              className="bg-white/10 hover:bg-white/20 text-white px-8 py-6 text-lg shadow-lgmag"
+            >
+              Magazine
+            </Button>
             <Button 
               onClick={() => navigate('/add-content')} 
               size="lg"
@@ -57,14 +64,13 @@ const Hero = () => {
             </Button>
             
             <Button 
-              onClick={handleWatchVideos} 
-              variant="outline" 
-              size="lg"
-              className="bg-white/10 backdrop-blur-sm border-white/20 hover:bg-white/20 text-white px-8 py-6 text-lg"
+              variant="ghost"
+              onClick={() => navigate('/image-search')}
+              className="bg-white/10 hover:bg-white/20 text-white px-8 py-6 text-lg shadow-lg"
             >
-              <Film className="mr-2" />
-              Watch Videos
+              Visual Hunt
             </Button>
+
           </motion.div>
           
           <motion.div

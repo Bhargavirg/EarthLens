@@ -1,0 +1,32 @@
+=======
+import React, { useState, useEffect } from 'react';
+
+>>>>>>> REPLACE
+<<<<<<< SEARCH
+const ShareAThought = () => {
+  const [posts, setPosts] = useState<Post[]>([]);
+  const [newPostContent, setNewPostContent] = useState('');
+  const [commentInputs, setCommentInputs] = useState<{ [key: number]: string }>({});
+
+=======
+const ShareAThought = () => {
+  const [posts, setPosts] = useState<Post[]>([]);
+  const [newPostContent, setNewPostContent] = useState('');
+  const [commentInputs, setCommentInputs] = useState<{ [key: number]: string }>({});
+
+  // Load posts from localStorage on mount
+  useEffect(() => {
+    const storedPosts = localStorage.getItem('shareAThoughtPosts');
+    if (storedPosts) {
+      try {
+        setPosts(JSON.parse(storedPosts));
+      } catch (error) {
+        console.error('Failed to parse posts from localStorage', error);
+      }
+    }
+  }, []);
+
+  // Save posts to localStorage whenever posts change
+  useEffect(() => {
+    localStorage.setItem('shareAThoughtPosts', JSON.stringify(posts));
+  }, [posts]);

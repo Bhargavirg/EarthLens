@@ -14,9 +14,7 @@ import {
 } from "@/components/ui/select";
 import { MapPin } from "lucide-react";
 
-type CategoryType = "science" | "technology" | "history" | "culture" | "nature" | "space" | "wildlife" | 
-  "travel" | "marinelife" | "monuments" | "literature" | "art" | "flowers" | "food" | "anime" | "politics" | 
-  "sports" | "stories" ;
+import { CategoryType } from "@/types/categoryTypes";
 
 interface BasicInfoFormProps {
   title: string;
@@ -69,45 +67,50 @@ const BasicInfoForm = ({
             <SelectTrigger id="category">
               <SelectValue placeholder="Select a category" />
             </SelectTrigger>
-            <SelectContent>
-              <SelectGroup>
-                <SelectLabel>Nature</SelectLabel>
-                <SelectItem value="nature">Nature</SelectItem>
-                <SelectItem value="wildlife">Wildlife</SelectItem>
-                <SelectItem value="flowers">Flowers</SelectItem>
-                <SelectItem value="marinelife">Marine Life</SelectItem>
-              </SelectGroup>
-              <SelectGroup>
-                <SelectLabel>Science & Technology</SelectLabel>
-                <SelectItem value="science">Science</SelectItem>
-                <SelectItem value="technology">Technology</SelectItem>
-                <SelectItem value="space">Space</SelectItem>
-              </SelectGroup>
-              <SelectGroup>
-                <SelectLabel>Culture & History</SelectLabel>
-                <SelectItem value="culture">Culture</SelectItem>
-                <SelectItem value="history">History</SelectItem>
-                <SelectItem value="monuments">Monuments</SelectItem>
-                <SelectItem value="literature">Literature</SelectItem>
-                <SelectItem value="art">Art</SelectItem>
-              </SelectGroup>
-              <SelectGroup>
-                <SelectLabel>Lifestyle</SelectLabel>
-                <SelectItem value="travel">Travel</SelectItem>
-                <SelectItem value="food">Food</SelectItem>
-                <SelectItem value="sports">Sports</SelectItem>
-              </SelectGroup>
-              <SelectGroup>
-                <SelectLabel>Entertainment</SelectLabel>
-                <SelectItem value="anime">Anime</SelectItem>
-                <SelectItem value="stories">Stories</SelectItem>
-              </SelectGroup>
-              <SelectGroup>
-                <SelectLabel>Others</SelectLabel>
-                <SelectItem value="politics">Politics</SelectItem>
-                
-              </SelectGroup>
-            </SelectContent>
+          <SelectContent>
+            <SelectGroup>
+              <SelectLabel>Nature</SelectLabel>
+              <SelectItem value="nature">Nature</SelectItem>
+              <SelectItem value="wildlife">Wildlife</SelectItem>
+              <SelectItem value="flowers">Flowers</SelectItem>
+              <SelectItem value="marinelife">Marine Life</SelectItem>
+              <SelectItem value="deep-earth-geology">Deep Earth Geology</SelectItem>
+            </SelectGroup>
+            <SelectGroup>
+              <SelectLabel>Science & Technology</SelectLabel>
+              <SelectItem value="science">Science</SelectItem>
+              <SelectItem value="technology">Technology</SelectItem>
+              <SelectItem value="space">Space</SelectItem>
+              <SelectItem value="climate">Climate</SelectItem>
+            </SelectGroup>
+            <SelectGroup>
+              <SelectLabel>Culture & History</SelectLabel>
+              <SelectItem value="culture">Culture</SelectItem>
+              <SelectItem value="history">History</SelectItem>
+              <SelectItem value="monuments">Monuments</SelectItem>
+              <SelectItem value="literature">Literature</SelectItem>
+              <SelectItem value="art">Art</SelectItem>
+              <SelectItem value="ancient-civilization">Ancient Civilization</SelectItem>
+              <SelectItem value="archeology">Archeology</SelectItem>
+              <SelectItem value="mythology">Mythology</SelectItem>
+            </SelectGroup>
+            <SelectGroup>
+              <SelectLabel>Lifestyle</SelectLabel>
+              <SelectItem value="travel">Travel</SelectItem>
+              <SelectItem value="food">Food</SelectItem>
+              <SelectItem value="sports">Sports</SelectItem>
+            </SelectGroup>
+            <SelectGroup>
+              <SelectLabel>Entertainment</SelectLabel>
+              <SelectItem value="anime">Anime</SelectItem>
+              <SelectItem value="stories">Stories</SelectItem>
+            </SelectGroup>
+            <SelectGroup>
+              <SelectLabel>Others</SelectLabel>
+              <SelectItem value="politics">Politics</SelectItem>
+              
+            </SelectGroup>
+          </SelectContent>
           </Select>
         </div>
         

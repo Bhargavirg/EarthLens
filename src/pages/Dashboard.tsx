@@ -1,5 +1,5 @@
 
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import BlogCard from "@/components/blog/BlogCard";
@@ -13,17 +13,36 @@ import { motion } from "framer-motion";
 const Dashboard = () => {
   const [gridView, setGridView] = useState(true);
   const [searchQuery, setSearchQuery] = useState("");
-  
+  const [userPosts, setUserPosts] = useState([]);
+
+  useEffect(() => {
+    // Load user posts from localStorage
+    const storedPostsJSON = localStorage.getItem('earthLensUserPosts');
+    if (storedPostsJSON) {
+      const storedPostsObj = JSON.parse(storedPostsJSON);
+      const storedPostsArray = Object.values(storedPostsObj);
+      setUserPosts(storedPostsArray);
+    }
+  }, []);
+
   // Fix: Combine all posts from the different categories for display
   const allPosts = Object.values(mockData.byCategory || {}).flat();
   // Also include featured and recent posts
   const combinedPosts = [
     ...(mockData.featured ? [mockData.featured] : []), 
     ...(mockData.recent || []), 
-    ...allPosts
+    ...allPosts,
+    ...userPosts
   ];
   // Remove duplicates by ID
   let uniquePosts = Array.from(new Map(combinedPosts.map(post => [post?.id, post])).values()).filter(Boolean);
+
+  // Sort posts by publishedAt descending to show latest posts first
+  uniquePosts.sort((a, b) => {
+    const dateA = new Date(a.publishedAt || a.updatedAt || 0).getTime();
+    const dateB = new Date(b.publishedAt || b.updatedAt || 0).getTime();
+    return dateB - dateA;
+  });
   
   // Filter posts by search query
   if (searchQuery) {
